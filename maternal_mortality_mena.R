@@ -6,13 +6,17 @@
 #
 # Purpose:
 # To compare maternal mortality trends between
-# conflict-affected and non-conflict countries
+# conflict-affected and comparison countries
 # in the Middle East and North Africa from
 # 2000–2023.
 #
 # Data source: 
 # Our World in Data Maternal Mortality Ratio
 # (sourced from WHO Global Health Observatory)
+#
+# Note:
+# Run this script from the main project folder.
+# The data file should be saved in data/.
 # ==========================================
 
 library(tidyverse)
@@ -22,8 +26,11 @@ library(tidyverse)
 # ------------------------------------------
 
 mmr <- read.csv(
-  "~/Desktop/maternal-mortality-ratio-who-gho.csv"
-)
+  "data/maternal-mortality-ratio-who-gho.csv"
+) %>%
+  rename(
+    mmr = Maternal.mortality.ratio..per.100.000.live.births.
+  )
 
 # ------------------------------------------
 # step 2: select countries of interest
@@ -55,6 +62,17 @@ all_countries <- c(
   comparison_countries
 )
 
+# stop if any country name is missing from the data
+
+missing_countries <- setdiff(all_countries, unique(mmr$Entity))
+
+if (length(missing_countries) > 0) {
+  stop(
+    "Missing from data: ",
+    paste(missing_countries, collapse = ", ")
+  )
+}
+
 # ------------------------------------------
 # step 3: filter for years and countries
 # ------------------------------------------
@@ -85,15 +103,74 @@ mmr_subset <- mmr_subset %>%
 trend_data <- mmr_subset %>%
   group_by(group, Year) %>%
   summarize(
-    mean_mmr = mean(
-      Maternal.mortality.ratio..per.100.000.live.births.,
-      na.rm = TRUE
-    ),
+    mean_mmr = mean(mmr, na.rm = TRUE),
     .groups = "drop"
   )
 
 # ------------------------------------------
-# step 6: create trend figure
+# step 6: check the size of the gap
+# ------------------------------------------
+
+# absolute gap = difference between group averages
+# relative gap = ratio of group averages
+
+calculate_gap <- function(data) {
+  data %>%
+    group_by(group, Year) %>%
+    summarize(
+      mean_mmr = mean(mmr, na.rm = TRUE),
+      .groups = "drop"
+    ) %>%
+    pivot_wider(
+      names_from = group,
+      values_from = mean_mmr
+    ) %>%
+    mutate(
+      absolute_gap = `Conflict-Affected` - `Comparison Countries`,
+      relative_gap = `Conflict-Affected` / `Comparison Countries`
+    )
+}
+
+# all countries
+
+calculate_gap(mmr_subset) %>%
+  print(n = Inf)
+
+# without Morocco, which had the highest ratio
+# of any included country in 2000 and raises the
+# comparison average
+
+mmr_subset %>%
+  filter(Entity != "Morocco") %>%
+  calculate_gap() %>%
+  print(n = Inf)
+
+# without Yemen, which raises the
+# conflict-affected average
+
+mmr_subset %>%
+  filter(Entity != "Yemen") %>%
+  calculate_gap() %>%
+  print(n = Inf)
+
+# change within each country, 2000 to 2023
+
+mmr_subset %>%
+  filter(Year %in% c(2000, 2023)) %>%
+  select(group, Entity, Year, mmr) %>%
+  pivot_wider(
+    names_from = Year,
+    values_from = mmr,
+    names_prefix = "mmr_"
+  ) %>%
+  mutate(
+    percent_change = 100 * (mmr_2023 - mmr_2000) / mmr_2000
+  ) %>%
+  arrange(percent_change) %>%
+  print(n = Inf)
+
+# ------------------------------------------
+# step 7: create trend figure
 # ------------------------------------------
 
 ggplot(
@@ -120,7 +197,7 @@ ggplot(
   
   labs(
     title = "Maternal Mortality Trends in MENA Countries (2000–2023)",
-    subtitle = "Conflict-affected countries (Syria, Yemen, Iraq, Libya) compared with selected non-conflict MENA countries",
+    subtitle = "Conflict-affected countries (Syria, Yemen, Iraq, Libya) and regional comparison countries",
     x = "Year",
     y = "Maternal mortality ratio\n(per 100,000 live births)",
     color = NULL,
@@ -180,18 +257,18 @@ ggplot(
   )
 
 # ------------------------------------------
-# step 7: save figure
+# step 8: save figure
 # ------------------------------------------
 
 ggsave(
-  "~/Desktop/GitHub Projects/maternal_mortality_trends_mena_2000_2023.png",
+  "maternal_mortality_trends_mena_2000_2023.png",
   width = 14,
   height = 9,
   dpi = 300
 )
 
 # ------------------------------------------
-# step 8: create country-level figure
+# step 9: create country-level figure
 # ------------------------------------------
 
 featured_countries <- c(
@@ -213,7 +290,7 @@ ggplot(
   featured_data,
   aes(
     x = Year,
-    y = Maternal.mortality.ratio..per.100.000.live.births.,
+    y = mmr,
     color = Entity
   )
 ) +
@@ -305,11 +382,11 @@ ggplot(
   )
 
 # ------------------------------------------
-# step 9: save country-level figure
+# step 10: save country-level figure
 # ------------------------------------------
 
 ggsave(
-  "~/Desktop/GitHub Projects/maternal_mortality_by_country_2000_2023.png",
+  "maternal_mortality_by_country_2000_2023.png",
   width = 14,
   height = 9,
   dpi = 300
