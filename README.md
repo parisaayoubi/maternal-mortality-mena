@@ -150,6 +150,18 @@ Arguably, the most important takeaway is that maternal health does not exist in 
 
 ---
 
+## Reproducibility
+
+This analysis was conducted in R (version 4.6.0) using the tidyverse package. To reproduce it:
+
+1. Download or clone this repository. The dataset is included in the `data` folder and is also available from [Our World in Data](https://ourworldindata.org/grapher/maternal-mortality-ratio-who-gho).
+2. Set the main project folder as the working directory in R.
+3. Run `maternal_mortality_mena.R`.
+
+The script prints the group averages and gaps discussed above and saves both figures as PNG files.
+
+---
+
 ## Author
 
 Parisa Ayoubi, MPH
