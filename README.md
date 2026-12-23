@@ -73,7 +73,7 @@ Group averages are unweighted, meaning each country contributes equally regardle
 
 Maternal mortality declined substantially across nearly all countries included in the analysis. This pattern is consistent with broader improvements in maternal healthcare access, skilled birth attendance, emergency obstetric care, and health system capacity throughout the region.
 
-The overall trajectory is encouraging. Across much of MENA, maternal mortality fell steadily between 2000 and 2023, reflecting decades of investment in maternal and child health.
+The overall trajectory is encouraging; across much of MENA, maternal mortality fell steadily between 2000 and 2023, reflecting decades of investment in maternal and child health.
 
 ### Persistent Differences Between Conflict-Affected and Comparison Countries
 
