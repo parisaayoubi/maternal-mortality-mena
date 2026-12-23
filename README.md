@@ -41,7 +41,7 @@ The following countries were classified as conflict-affected:
 * Iraq
 * Libya
  
-Each experienced prolonged periods of armed conflict, foreign intervention, civil war, or substantial political instability during the study period, although not at the same time. The invasion of Iraq began in 2003, the conflicts in Syria and Libya in 2011, and Yemen’s current war in 2014. The grouping is fixed across all years, so it includes years before some of these conflicts began.
+Each experienced prolonged periods of armed conflict, foreign intervention, civil war, or substantial political instability during the study period, although not at the same time. The invasion of Iraq began in 2003, the conflicts in Syria and Libya in 2011, and Yemen’s current war in 2014. The grouping is fixed across all years, so it includes years before some of these conflicts began. Palestine is not included in this version of the analysis, which is discussed below.
  
 ### Comparison Countries
  
@@ -79,7 +79,7 @@ The overall trajectory is encouraging. Across much of MENA, maternal mortality f
  
 Despite improvements in both groups, conflict-affected countries exhibited higher average maternal mortality ratios throughout the study period. They began with substantially higher ratios and continued to experience poorer outcomes, on average, more than two decades later.
  
-Whether the gap narrowed depends on how it is measured. In absolute terms, it fell from approximately 70 to 46 deaths per 100,000 live births. In relative terms, it grew; the average ratio in conflict-affected countries was 2.3 times that of comparison countries in 2000 and 3.3 times in 2023. The gap was also already present in 2000, before the conflicts in Syria, Libya, and Yemen began, so conflict alone cannot explain it.
+Whether the gap narrowed depends on how it is measured. In absolute terms, it fell from approximately 70 to 46 deaths per 100,000 live births. In relative terms, it grew; the average ratio in conflict-affected countries was 2.3 times that of comparison countries in 2000 and 3.3 times in 2023. Part of this relative increase reflects Morocco, where the maternal mortality ratio fell from approximately 271 to 70. When Morocco is excluded, the relative gap is larger but grows less sharply, from 4.0 to 4.5. The gap was also already present in 2000, before the conflicts in Syria, Libya, and Yemen began, so those conflicts alone cannot explain it.
  
 ### The Influence of Yemen
  
@@ -89,7 +89,7 @@ Because the conflict-affected group contains only four countries, Yemen exerts c
  
 ### Syria Does Not Follow the Group Pattern
  
-One of the more surprising findings was Syria, whose maternal mortality ratio remained below the comparison group average in nearly every year, including most years of its civil war. This may reflect a stronger health system prior to the conflict, but it may also reflect the difficulty of measuring maternal deaths during one.
+One of the more surprising findings was Syria, whose maternal mortality ratio remained below the comparison group average in nearly every year, including most years of its civil war, although Morocco raises that average considerably. This may reflect a stronger health system prior to the conflict, but it may also reflect the difficulty of measuring maternal deaths during one.
  
 ### Country Trajectories Tell a Different Story
  
@@ -99,7 +99,7 @@ These patterns are consistent with existing evidence demonstrating that conflict
  
 ### A Regional Increase Around 2020–2021
  
-One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021. The increase appears across multiple countries and is not limited to those experiencing active armed conflict. Of the seven countries plotted individually, all had higher ratios in 2021 than in 2020, with Jordan, Libya, and Lebanon showing the sharpest rises. This timing coincides with the COVID-19 pandemic.
+One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021. The increase appears across multiple countries and is not limited to those experiencing active armed conflict. All seven countries plotted individually had higher ratios in 2021 than in 2020, with Jordan, Libya, and Lebanon showing the sharpest rises. This timing coincides with the COVID-19 pandemic.
  
 What makes this pattern particularly striking is that it appears across countries with very different political and economic circumstances. It should be interpreted with caution, however. For 2020 through 2022, the United Nations estimates used [a modified approach](https://unstats.un.org/sdgs/metadata/files/Metadata-03-01-01.pdf) that added a modeled COVID-19 component to a baseline estimated without the pandemic, so the increase partly reflects how the estimates were constructed. Reduced healthcare access, delayed care-seeking, workforce shortages, and strained hospital systems may have affected maternal health outcomes across the region, but these data cannot confirm it.
  
@@ -113,15 +113,17 @@ The country-level analysis demonstrates substantial variation within both groups
  
 ---
  
-## The Absence of Palestine
+## Palestine
  
-Palestine was not included in this analysis. Given Palestine’s central role in discussions of conflict, displacement, humanitarian health, and regional politics, this omission warrants consideration.
+Palestine is not included in the figures or group averages above. This is a significant omission, because an analysis of conflict and maternal health in this region is incomplete without Palestinian women. I intend to address it in Part 2 of this project, which will focus on Palestine and on how maternal mortality changes within countries as conflict begins and escalates.
  
-Our World in Data does publish an estimate for Palestine, approximately 16 maternal deaths per 100,000 live births in 2023. However, the collection of maternal mortality data depends on administrative, demographic, and surveillance systems that may be affected by political fragmentation, movement restrictions, resource limitations, and ongoing conflict. When the Palestinian Ministry of Health and UNFPA prepared their [2022 maternal mortality report](https://palestine.unfpa.org/sites/default/files/pub-pdf/2024-09/Maternal%20Mortality%20Report%20-%20West%20Bank.pdf), colleagues in Gaza were unable to participate because of the war, and the report covers only the West Bank.
+The available estimates already show what Palestinians achieved under occupation. According to Our World in Data, Palestine’s maternal mortality ratio fell from approximately 59 deaths per 100,000 live births in 2000 to 16 in 2023. This 73% decline was larger than that of any conflict-affected country examined here, and it occurred despite movement restrictions, blockade, and repeated military assaults on Gaza.
  
-This illustrates a broader challenge within global health research: populations experiencing some of the most significant humanitarian burdens are often among the most difficult to measure. As a result, data availability should not be mistaken for certainty or for political neutrality.
+Much of what made that progress possible in Gaza has since been destroyed. According to the [United Nations Human Rights Office](https://www.un.org/unispal/?p=313640), Israeli attacks have damaged or destroyed 94% of Gaza’s hospitals, and by October 2024, women in Gaza were three times more likely to die in childbirth than before October 2023. A [United Nations Commission of Inquiry](https://www.un.org/unispal/en/document/report-of-the-commission-of-inquiry-israel-gender-based-violence-13march2025) found that sexual and reproductive healthcare facilities across Gaza were systematically destroyed, and [concluded](https://www.rte.ie/news/middle-east/2025/0313/1501874-genocide-report/) that this destruction included genocidal acts. An estimate of 16 deaths per 100,000 live births in 2023 conveys none of this.
  
-Future analyses could explore maternal health outcomes in Palestine using these estimates alongside WHO regional reports, Palestinian Ministry of Health publications, and humanitarian health datasets.
+Terms such as “conflict” and “instability” can obscure responsibility. Women in Gaza are not dying in childbirth because of an abstract crisis; they are dying after hospitals were attacked, medical supplies were blocked, and families were displaced and starved. These deaths are preventable, and protecting maternal health in Palestine requires an end to the conditions that produce them.
+ 
+The data themselves are also shaped by this violence. When the Palestinian Ministry of Health and UNFPA prepared their [2022 maternal mortality report](https://palestine.unfpa.org/sites/default/files/pub-pdf/2024-09/Maternal%20Mortality%20Report%20-%20West%20Bank.pdf), colleagues in Gaza were unable to participate because of the war, and the report covers only the West Bank. Populations experiencing some of the most significant humanitarian burdens are often among the most difficult to measure, and data availability should not be mistaken for political neutrality. Part 2 will therefore also examine what these estimates cannot show.
  
 ---
  
@@ -144,7 +146,7 @@ Several limitations should be considered when interpreting these findings.
  
 Maternal mortality declined in both groups between 2000 and 2023. Despite this progress, conflict-affected countries reported higher average maternal mortality ratios than their regional counterparts, and the relative gap between them grew. At the same time, the findings suggest that conflict alone cannot explain variation in maternal health outcomes, as Syria and Iraq both demonstrate.
  
-Perhaps the most important takeaway is that maternal health does not exist in isolation. Understanding maternal mortality requires looking beyond the health sector itself and considering the broader environments that shape people’s lives.
+Arguably, the most important takeaway is that maternal health does not exist in isolation. Understanding maternal mortality requires looking beyond the health sector itself and considering the broader environments that shape people’s lives.
  
 ---
  
