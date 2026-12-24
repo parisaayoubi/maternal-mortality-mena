@@ -99,13 +99,13 @@ These findings are consistent with existing evidence demonstrating that conflict
  
 ### A Regional Increase Around 2020–2021
  
-One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021. The increase appears across multiple countries and is not limited to those experiencing active armed conflict. All seven countries plotted individually had higher ratios in 2021 than in 2020, with Jordan, Libya, and Lebanon showing the sharpest rises. This timing coincides with the COVID-19 pandemic.
+One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021. The increase appears across multiple countries and is not limited to those experiencing active armed conflict. All seven countries plotted individually had higher ratios in 2021 than in 2020, with Jordan, Libya, and Lebanon showing the sharpest rises. By 2022, all seven had returned close to or below their 2019 levels. This timing coincides with the COVID-19 pandemic.
  
 What makes this pattern particularly striking is that it appears across countries with very different political and economic circumstances. It should be interpreted with caution, however. For 2020 through 2022, the United Nations estimates used [a modified approach](https://unstats.un.org/sdgs/metadata/files/Metadata-03-01-01.pdf) that added a modeled COVID-19 component to a baseline estimated without the pandemic, so the increase partly reflects how the estimates were constructed. Reduced healthcare access, delayed care-seeking, workforce shortages, and strained hospital systems may have affected maternal health outcomes across the region, but these data cannot confirm it.
  
 ### Lebanon as an Intermediate Case
- 
-Lebanon occupies a particularly interesting position within the dataset. Its maternal mortality ratio remained slightly below Syria’s and far below Yemen’s for most of the study period, yet it rose from approximately 15 in 2019 to 54 in 2021, surpassing Syria. This increase coincided with economic collapse and the Beirut port explosion as well as the pandemic. The country’s trajectory serves as a reminder that health outcomes may be shaped not only by warfare but also by economic collapse, governance crises, infrastructure failures, and prolonged institutional strain.
+
+Lebanon occupies a particularly interesting position within the dataset. Its maternal mortality ratio remained slightly below Syria’s and far below Yemen’s for most of the study period, yet it rose from approximately 15 in 2019 to 54 in 2021, surpassing Syria. By 2022, it had returned to approximately 15. The increase coincided with the pandemic, economic collapse, and the Beirut port explosion. However, because the ratio fell so quickly while the economic crisis continued, the increase may largely reflect the modeled COVID-19 component. Economic collapse and prolonged institutional strain can shape maternal health, but these estimates cannot show how much they did so in Lebanon.
  
 ### Conflict Is Not the Sole Explanation
  
